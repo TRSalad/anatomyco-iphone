@@ -1,12 +1,12 @@
 {
-  "name": "Anatomyco — Identification de champignons",
+  "name": "Anatomyco — champignons (iPhone)",
   "short_name": "Anatomyco",
-  "description": "Identifier les champignons à partir de l'observation, hors connexion.",
+  "description": "Identifier les champignons à partir de l'observation, hors connexion : les critères principaux, en images.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
+  "orientation": "portrait",
   "background_color": "#F4F1EA",
   "theme_color": "#F4F1EA",
   "icons": [
